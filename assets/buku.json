@@ -1,0 +1,62 @@
+[
+  {
+    "judul": "Algoritma dan Struktur Data",
+    "kategori": "Ilmu Komputer",
+    "penulis": "Abdul Kadir",
+    "tahun": "2020"
+  },
+  {
+    "judul": "Basis Data: Konsep dan Aplikasi",
+    "kategori": "Database",
+    "penulis": "Ramez Elmasri",
+    "tahun": "2019"
+  },
+  {
+    "judul": "Pemrograman Java untuk Pemula",
+    "kategori": "Programming",
+    "penulis": "Herbert Schildt",
+    "tahun": "2021"
+  },
+  {
+    "judul": "Rekayasa Perangkat Lunak",
+    "kategori": "Software Engineering",
+    "penulis": "Ian Sommerville",
+    "tahun": "2015"
+  },
+  {
+    "judul": "Jaringan Komputer",
+    "kategori": "Computer Networking",
+    "penulis": "Andrew S. Tanenbaum",
+    "tahun": "2016"
+  },
+  {
+    "judul": "Sistem Operasi",
+    "kategori": "Operating System",
+    "penulis": "Abraham Silberschatz",
+    "tahun": "2018"
+  },
+  {
+    "judul": "Kecerdasan Buatan",
+    "kategori": "Artificial Intelligence",
+    "penulis": "Stuart Russell",
+    "tahun": "2020"
+  },
+  {
+    "judul": "Pemrograman Web Lanjutan",
+    "kategori": "Programming",
+    "penulis": "Bila Lisiana",
+    "tahun": "2025"
+  },
+  {
+    "judul": "Mobile App Development dengan Flutter",
+    "kategori": "Programming",
+    "penulis": "Bila Lisiana",
+    "tahun": "2025"
+  },
+  {
+    "judul": "Analisis dan Perancangan Sistem Informasi",
+    "kategori": "Software Engineering",
+    "penulis": "Kendall & Kendall",
+    "tahun": "2017"
+  }
+]
